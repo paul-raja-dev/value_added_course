@@ -10,4 +10,16 @@ def print_details():
     print('College : ', college)
 
 
-print_details()
+# print_details()
+
+def print_pattern():
+    # nums = [10, 20, 30]
+    print(10, 20, 30, sep=' *** ')
+
+print_pattern()
+
+def print_numbers():
+    for i in range(1,21):
+        print(i, end=" ")
+
+
